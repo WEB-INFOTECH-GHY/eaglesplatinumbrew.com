@@ -217,7 +217,7 @@
             </h2>
         </div>
 
-        <div class="row">
+        <div class="row madie">
 
             <!-- Assam Tea -->
             <div class="col-lg-4 col-md-6">
